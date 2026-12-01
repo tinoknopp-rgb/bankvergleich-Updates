@@ -1,11 +1,16 @@
 {
-  "beschreibung": "Vergleicht Online-Banken, Gehaltskonten, Kreditkarten und Kredite – mit KI-Prüfung und Schufa-Auswertung.",
-  "tester_text": "Bitte besonders den Konto- und Kreditvergleich testen. Keine echten Zugangsdaten eingeben.",
+  "beschreibung": "Gehaltskonten, Kreditkarten und Kredite vergleichen – mit eigener Bank, Kontoauszug- und Schufa-Auswertung per KI",
+  "tester_text": "Bitte besonders testen: Meine Bank wählen und schauen, ob die Ersparnis stimmt; Menü ⋮ → Bewerten / Fehler melden.",
   "links": [
     {
-      "name": "📜 Alle Versionen",
-      "url": "https://github.com/tinoknopp-rgb/bankvergleich-Updates/releases",
-      "info": "Downloads"
+      "name": "🌐 Online-Version mit KI",
+      "url": "https://claude.ai/artifact/DS6Xdy2XoES5yt8djAE2o9",
+      "info": "Kontoauszüge, Jahresabschluss und Schufa mit KI auswerten"
+    },
+    {
+      "name": "📘 Anleitung",
+      "url": "https://github.com/tinoknopp-rgb/bankvergleich-Updates#readme",
+      "info": "Installieren & Updates"
     }
   ]
 }
